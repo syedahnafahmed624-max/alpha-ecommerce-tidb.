@@ -1,1 +1,1 @@
-# alpha-ecommerce-tidb.
+# alpha-ecommerce-tidb.TiDB deployment setup
